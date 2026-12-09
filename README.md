@@ -6,8 +6,6 @@ The road is drawn in perspective and bends through left and right curves. Roadsi
 
 ![Gameplay (simulator capture)](docs/images/sim_gameplay.gif)
 
-> The screenshots and GIF in this README were rendered from the game code by a desktop simulator, so they show exactly what the firmware draws. Photos of the real hardware go in `docs/images/photos/`.
-
 ---
 
 ## Contents
